@@ -1,0 +1,14 @@
+* { box-sizing: border-box; }
+body { margin: 0; font: 14px/1.4 system-ui, sans-serif; background: #e9ecf1; color: #1d2433; }
+.app { display: flex; flex-direction: column; height: 100vh; }
+header { display: flex; gap: 16px; align-items: center; padding: 10px 16px; background: #1d2433; color: #fff; }
+header select { font: inherit; }
+header label { display: flex; gap: 8px; align-items: center; }
+.muted { color: #8a93a6; font-size: 12px; }
+.panes { flex: 1; display: grid; grid-template-columns: 1fr auto auto; gap: 12px; padding: 12px; min-height: 0; overflow: auto; }
+.pane { display: flex; flex-direction: column; min-height: 0; }
+.pane h4 { margin: 0 0 6px; font-size: 12px; text-transform: uppercase; letter-spacing: 0.05em; color: #5b6478; }
+.source textarea { flex: 1; min-width: 260px; font: 12px/1.5 ui-monospace, monospace; padding: 10px; border: 1px solid #c9cfda; border-radius: 6px; resize: none; }
+.frame { flex: 1; background: #fff; box-shadow: 0 1px 4px #0002; overflow: auto; }
+.frame canvas { display: block; }
+.frame iframe { border: 0; display: block; min-height: 100%; }
